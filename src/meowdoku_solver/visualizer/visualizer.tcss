@@ -1,0 +1,24 @@
+Screen {
+    layout: vertical;
+}
+
+#title, #status {
+    width: 1fr;
+    text-align: center;
+    margin: 1 2;
+}
+
+#stats {
+    height: 1;
+    margin: 0 2 1 2;
+    align: center middle;
+}
+
+#tiles-left {
+    margin-right: 3;
+}
+
+#board {
+    height: 1fr;
+    content-align: center top;
+}

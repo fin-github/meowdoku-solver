@@ -1,0 +1,28 @@
+[project]
+name = "meowdoku-solver"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Finae Kae", email = "fin@mace.law" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "argparse>=1.4.0",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "rich>=15.0.0",
+    "textual>=8.2.8",
+    "textual-dev>=1.8.0",
+]
+
+[project.scripts]
+meowdoku-solver = "meowdoku_solver:main"
+solve = "meowdoku_solver.solve:main"
+board-gen = "meowdoku_solver.board_gen:main"
+visualizer = "meowdoku_solver.visualizer:main"
+visualiser = "meowdoku_solver.visualizer:main"
+
+[build-system]
+requires = ["uv_build>=0.12.8,<0.13.0"]
+build-backend = "uv_build"
